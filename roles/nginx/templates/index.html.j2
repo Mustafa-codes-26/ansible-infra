@@ -1,0 +1,6 @@
+<h1>{{ company_name }}</h1>
+<p>Hostname: {{ ansible_hostname }}</p>
+<p>IP Address: {{ ansible_default_ipv4.address }}</p>
+<p>OS: {{ ansible_distribution }} {{ ansible_distribution_version }}</p>
+<p>RAM: {{ ansible_memtotal_mb }} MB</p>
+<p>CPU Cores: {{ ansible_processor_vcpus }}</p>

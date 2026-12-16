@@ -1,0 +1,6 @@
+- name: Create application users
+  user:
+    name: "{{ item }}"
+    shell: /bin/bash
+    state: present
+  loop: "{{ app_users }}"
